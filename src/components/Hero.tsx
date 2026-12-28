@@ -108,13 +108,17 @@ export function Hero({ onExploreClick }: HeroProps) {
   return (
     <section
       id="top"
-      className="relative flex min-h-screen items-center overflow-hidden pt-24 pb-14 lg:pt-28 lg:pb-16"
+      className="relative flex min-h-screen items-center overflow-hidden bg-[#EED9BF] pt-24 pb-14 lg:pt-28 lg:pb-16"
     >
-      {/* Full-Section Warm Sunlit Studio Background */}
-      <div
+      {/* Full-Section Warm Sunlit Studio Background (Preloaded & Eager) */}
+      <img
+        src={featuredProduct.image}
+        alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-cover bg-center scale-105 blur-[7px] brightness-95"
-        style={{ backgroundImage: `url(${featuredProduct.image})` }}
+        loading="eager"
+        decoding="sync"
+        fetchPriority="high"
+        className="pointer-events-none absolute inset-0 h-full w-full scale-105 object-cover object-center blur-[7px] brightness-95"
       />
       <div
         aria-hidden="true"
