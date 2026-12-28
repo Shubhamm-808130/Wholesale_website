@@ -19,80 +19,79 @@ interface TokriSlot {
   dropRotate: number;
 }
 
-// Organic arrangement tucked cleanly inside the curved bamboo tokri,
-// with independent freefall timing/height/duration per packet.
+// Organic arrangement inside the bamboo tokri with smooth, even, individual drop timing:
 const TOKRI_SLOTS: TokriSlot[] = [
   {
     id: 'vermicelli-pasta-red',
     className:
       'z-10 bottom-[160px] sm:bottom-[205px] left-1/2 -translate-x-[56%] -rotate-6 h-[130px] w-[104px] sm:h-[172px] sm:w-[134px]',
-    dropY: '-92vh',
-    dropDelay: 0.05,
-    dropDuration: 1.65,
-    dropRotate: -14,
-  },
-  {
-    id: 'soya-chunks',
-    className:
-      'z-15 bottom-[144px] sm:bottom-[184px] left-1/2 translate-x-[42px] sm:translate-x-[58px] rotate-[7deg] h-[135px] w-[105px] sm:h-[178px] sm:w-[136px]',
-    dropY: '-105vh',
-    dropDelay: 0.42,
-    dropDuration: 2.05,
-    dropRotate: 12,
+    dropY: '-90vh',
+    dropDelay: 0.1,
+    dropDuration: 1.35,
+    dropRotate: -10,
   },
   {
     id: 'haldi-powder',
     className:
       'z-15 bottom-[136px] sm:bottom-[172px] left-1/2 -translate-x-[152px] sm:-translate-x-[196px] -rotate-[7deg] h-[135px] w-[105px] sm:h-[178px] sm:w-[136px]',
-    dropY: '-88vh',
-    dropDelay: 0.24,
-    dropDuration: 1.85,
-    dropRotate: -10,
+    dropY: '-90vh',
+    dropDelay: 0.25,
+    dropDuration: 1.38,
+    dropRotate: -8,
+  },
+  {
+    id: 'soya-chunks',
+    className:
+      'z-15 bottom-[144px] sm:bottom-[184px] left-1/2 translate-x-[42px] sm:translate-x-[58px] rotate-[7deg] h-[135px] w-[105px] sm:h-[178px] sm:w-[136px]',
+    dropY: '-90vh',
+    dropDelay: 0.4,
+    dropDuration: 1.35,
+    dropRotate: 9,
   },
   {
     id: 'aata-vermicelli',
     className:
       'z-20 bottom-[98px] sm:bottom-[122px] left-1/2 -translate-x-[205px] sm:-translate-x-[265px] -rotate-[9deg] hidden sm:block h-[130px] w-[96px] sm:h-[166px] sm:w-[122px]',
-    dropY: '-110vh',
-    dropDelay: 0.68,
-    dropDuration: 1.75,
-    dropRotate: 16,
+    dropY: '-90vh',
+    dropDelay: 0.55,
+    dropDuration: 1.4,
+    dropRotate: -11,
   },
   {
     id: 'all-in-one-masala',
     className:
       'z-20 bottom-[95px] sm:bottom-[118px] left-1/2 translate-x-[110px] sm:translate-x-[144px] rotate-[9deg] hidden sm:block h-[130px] w-[96px] sm:h-[166px] sm:w-[122px]',
-    dropY: '-95vh',
-    dropDelay: 0.52,
-    dropDuration: 2.15,
-    dropRotate: -15,
+    dropY: '-90vh',
+    dropDelay: 0.7,
+    dropDuration: 1.38,
+    dropRotate: 11,
   },
   {
     id: 'multigrain-atta',
     className:
       'z-25 bottom-[64px] sm:bottom-[82px] left-1/2 -translate-x-[158px] sm:-translate-x-[206px] -rotate-[5deg] h-[152px] w-[116px] sm:h-[200px] sm:w-[150px]',
-    dropY: '-102vh',
-    dropDelay: 0.15,
-    dropDuration: 1.95,
-    dropRotate: 9,
+    dropY: '-90vh',
+    dropDelay: 0.85,
+    dropDuration: 1.35,
+    dropRotate: -7,
   },
   {
     id: 'suji-pasta',
     className:
       'z-25 bottom-[66px] sm:bottom-[84px] left-1/2 translate-x-[44px] sm:translate-x-[58px] rotate-[5deg] h-[152px] w-[116px] sm:h-[200px] sm:w-[150px]',
-    dropY: '-98vh',
-    dropDelay: 0.82,
-    dropDuration: 1.7,
-    dropRotate: -12,
+    dropY: '-90vh',
+    dropDelay: 1.0,
+    dropDuration: 1.38,
+    dropRotate: 7,
   },
   {
     id: 'chana-sattu',
     className:
       'z-30 bottom-[52px] sm:bottom-[68px] left-1/2 -translate-x-1/2 rotate-[1deg] h-[212px] w-[170px] sm:h-[275px] sm:w-[218px]',
-    dropY: '-115vh',
-    dropDelay: 0.98,
-    dropDuration: 2.1,
-    dropRotate: 8,
+    dropY: '-92vh',
+    dropDelay: 1.15,
+    dropDuration: 1.42,
+    dropRotate: 5,
   },
 ];
 
@@ -276,7 +275,7 @@ export function Hero({ onExploreClick }: HeroProps) {
                 }}
                 transition={{
                   duration: 1.65,
-                  delay: 1.15,
+                  delay: 1.25,
                   times: [0, 0.22, 0.42, 0.62, 0.78, 0.9, 1],
                   ease: 'easeInOut',
                 }}
@@ -295,7 +294,7 @@ export function Hero({ onExploreClick }: HeroProps) {
                     animate={{ y: 0, rotate: 0, opacity: 1 }}
                     transition={{
                       duration: slot.dropDuration,
-                      ease: [0.22, 1, 0.36, 1],
+                      ease: [0.25, 0.8, 0.25, 1],
                       delay: slot.dropDelay,
                     }}
                     className={`pointer-events-none absolute origin-bottom select-none bg-transparent ${slot.className}`}
