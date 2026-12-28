@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  html[lang="en"] {
+    --font-display: 'Fraunces', 'Rozha One', Georgia, serif;
+    --font-sans: 'Work Sans', 'Sahitya', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="hi"] {
+    --font-display: 'Rozha One', 'Fraunces', serif;
+    --font-sans: 'Sahitya', 'Work Sans', serif;
+  }
+
+  /* Lenis Smooth Scroll required rules — no native scroll-behavior: smooth */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FBF7F0;
+    color: #261710;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle warm grain / scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EBE1;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8A98E;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C2591B;
+}
