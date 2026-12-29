@@ -9,7 +9,6 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { LegalModal, type LegalDocType } from './components/LegalModal';
-import { MakingProcessSection } from './components/MakingProcessSection';
 import { InfiniteSlider } from './components/motion-primitives/InfiniteSlider';
 import { ProductsSection } from './components/ProductsSection';
 import { WhyUsSection } from './components/WhyUsSection';
@@ -101,7 +100,6 @@ function WholesaleAppContent() {
         </div>
 
         <ProductsSection onInquireProduct={(product) => setSelectedProduct(product)} />
-        <MakingProcessSection />
         <WhyUsSection />
         <AboutSection />
         <FaqSection />

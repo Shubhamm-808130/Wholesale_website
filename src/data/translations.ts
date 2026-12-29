@@ -54,41 +54,6 @@ export const TRANSLATIONS = {
       inquireBtn: 'Bulk Inquiry',
       callBtn: 'Call',
     },
-    makingProcess: {
-      eyebrow: 'How It Is Made',
-      title: 'From Raw Chana to Packed Mamta Chana Sattu',
-      subtitle:
-        'See how our flagship KT Food’s Mamta Brand Chana Sattu goes from farm-selected Bengal gram to hygienically sealed wholesale packs.',
-      stepLabel: 'Step',
-      nextStep: 'Next Stage',
-      replay: 'Restart Process',
-      steps: [
-        {
-          num: '01',
-          title: 'Raw Desi Chana Selection',
-          desc: 'Only bold, sun-dried Bengal gram (Desi Chana) is sourced and machine-cleaned to remove dust, stones, and broken grains.',
-          badge: '100% Pure Raw Grain',
-        },
-        {
-          num: '02',
-          title: 'Slow Traditional Roasting',
-          desc: 'Cleaned chana is evenly roasted at controlled heat to bring out its signature nutty aroma and make it easy to digest.',
-          badge: 'Rich Roasted Aroma',
-        },
-        {
-          num: '03',
-          title: 'Hygienic Fine Grinding',
-          desc: 'Roasted chana is cooled and finely milled in clean food-grade grinders, preserving natural protein, fibre, and freshness.',
-          badge: 'High Protein & Fibre',
-        },
-        {
-          num: '04',
-          title: 'Sealed Mamta Brand Packaging',
-          desc: 'Fresh sattu is weighed and heat-sealed in moisture-lock pouches, then packed into wholesale master cartons for fast dispatch.',
-          badge: 'Ready for Wholesale',
-        },
-      ],
-    },
     whyUs: {
       eyebrow: 'Why Partner With Us',
       title: 'Built for Wholesalers, Distributors & Kirana Marts',
@@ -311,41 +276,6 @@ export const TRANSLATIONS = {
       wholesaleOnlyTag: 'केवल थोक',
       inquireBtn: 'थोक पूछताछ',
       callBtn: 'कॉल',
-    },
-    makingProcess: {
-      eyebrow: 'निर्माण प्रक्रिया',
-      title: 'कच्चे चने से पैक हुए ममता चना सत्तू तक का सफर',
-      subtitle:
-        'देखिए कैसे हमारा प्रमुख उत्पाद केटी फूड्स ममता ब्रांड चना सत्तू शुद्ध कच्चे चने से लेकर स्वच्छ थोक पैकिंग तक तैयार होता है।',
-      stepLabel: 'चरण',
-      nextStep: 'अगला चरण',
-      replay: 'शुरू से देखें',
-      steps: [
-        {
-          num: '01',
-          title: 'शुद्ध देसी चने का चयन',
-          desc: 'सबसे पहले बेहतरीन देसी चने को चुना जाता है और मशीन से छानकर धूल, कंकड़ व खराब दाने पूरी तरह अलग किए जाते हैं।',
-          badge: '100% शुद्ध कच्चा अनाज',
-        },
-        {
-          num: '02',
-          title: 'पारंपरिक धीमी भुनाई',
-          desc: 'साफ किए गए चने को सही तापमान पर एकसमान भुना जाता है, जिससे सत्तू में असली देसी खुशबू और स्वाद आता है।',
-          badge: 'असली भुना स्वाद',
-        },
-        {
-          num: '03',
-          title: 'स्वच्छ पिसाई और ठंडा करना',
-          desc: 'भुने हुए चने को ठंडा करके स्वच्छ फूड-ग्रेड चक्की में बारीक पीसा जाता है ताकि प्राकृतिक प्रोटीन और फाइबर बना रहे।',
-          badge: 'प्रोटीन व फाइबर युक्त',
-        },
-        {
-          num: '04',
-          title: 'ममता ब्रांड सीलबंद पैकिंग',
-          desc: 'ताजा सत्तू को नमी-रोधी पाउच में सील करके थोक सप्लाई के लिए मास्टर कार्टन में पैक किया जाता है।',
-          badge: 'थोक सप्लाई के लिए तैयार',
-        },
-      ],
     },
     whyUs: {
       eyebrow: 'हमारी खासियत',
